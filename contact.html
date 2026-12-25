@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; connect-src https://formspree.io; form-action https://formspree.io; base-uri 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#27b5d8">
+<title>Contact | Pocket Fish Tank</title>
+<meta name="description" content="Send a privacy question or support request about Pocket Fish Tank.">
+<link rel="icon" type="image/webp" href="goober.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<div class="wrap top">
+<img src="goober.webp" alt="" width="80" height="80">
+<p class="name">Pocket Fish Tank<small>including Goober’s Ocean Dash</small></p>
+<nav aria-label="Pages">
+<a href="./">Privacy</a>
+<a href="contact.html" aria-current="page">Contact</a>
+</nav>
+</div>
+</header>
+<main id="main" class="wrap">
+<h1>Contact</h1>
+<p>Questions about privacy, need a hand with the game, or want a message you sent here deleted? Write to us below.</p>
+<p>Please don’t include sensitive personal information. If you’re a child, ask a parent or guardian to write for you.</p>
+<form id="contact" action="https://formspree.io/f/xjyrjgko" method="POST">
+<label for="email">Reply email <span>(optional)</span></label>
+<input id="email" name="email" type="email" autocomplete="email" maxlength="254" aria-describedby="email-hint">
+<p class="hint" id="email-hint">Only needed if you’d like an answer.</p>
+<label for="message">Message <span>(required)</span></label>
+<textarea id="message" name="message" required maxlength="5000"></textarea>
+<div class="trap" aria-hidden="true"><label for="gotcha">Leave this empty</label><input id="gotcha" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+<button type="submit">Send message</button>
+<p id="status" role="status"></p>
+</form>
+<p class="hint">Messages are handled by Formspree. See the <a href="./">Privacy Policy</a>.</p>
+<script src="contact.js"></script>
+</main>
+<footer class="wrap">Copyright © 2026 Eric Johnson. All rights reserved.</footer>
+</body>
+</html>
