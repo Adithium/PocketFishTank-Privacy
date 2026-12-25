@@ -66,3 +66,9 @@ footer { padding: 1.75rem 0 2.5rem; color: #e2f4f9; font-size: .95rem; text-alig
   nav { width: 100%; margin: 0; }
   nav a { flex: 1; text-align: center; }
 }
+
+.button { display: inline-block; margin-top: .4rem; padding: .9rem 2.1rem; border-radius: 2rem; background: var(--link); color: #fff; font-size: 1.15rem; font-weight: 700; text-decoration: none; }
+.button:hover { background: #054f6c; }
+ol { margin: 0 0 .9rem; padding-left: 1.4rem; }
+li { margin-bottom: .45rem; }
+code { font-size: .85em; overflow-wrap: anywhere; }
