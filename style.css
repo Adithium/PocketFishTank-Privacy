@@ -72,3 +72,11 @@ footer { padding: 1.75rem 0 2.5rem; color: #e2f4f9; font-size: .95rem; text-alig
 ol { margin: 0 0 .9rem; padding-left: 1.4rem; }
 li { margin-bottom: .45rem; }
 code { font-size: .85em; overflow-wrap: anywhere; }
+
+.steps { margin: 1.2rem 0 0; padding: 0; list-style: none; }
+.steps > li { margin: 0 0 1.1rem; padding: 1.2rem clamp(1rem, 4vw, 1.5rem) 1.3rem; border: 2px solid #bcdde8; border-radius: 1.2rem; background: #f1f9fc; }
+.steps h3 { margin: 0 0 .6rem; font-size: 1.25rem; line-height: 1.35; }
+.steps h3 span { display: table; margin-bottom: .5rem; padding: .2rem .95rem; border-radius: 2rem; background: var(--sun); font-size: 1rem; font-weight: 800; }
+.steps .button { margin-top: 0; text-align: center; }
+.note { padding: .75rem 1rem; border-left: .35rem solid var(--sun); border-radius: .5rem; background: #fff6d6; }
+@media (max-width: 34rem) { .steps .button { display: block; padding-inline: 1rem; } }
